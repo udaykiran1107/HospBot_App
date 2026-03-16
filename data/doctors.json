@@ -1,0 +1,66 @@
+[
+  {
+    "department": "Cardiology",
+    "name": "Dr. Suraj H. Chavan",
+    "qualification": "MBBS, MD, DNB (Cardiology)",
+    "days": "MON-SAT",
+    "time": "1:00PM-3:00PM",
+    "fee": "\u20b9790"
+  },
+  {
+    "department": "Cardiology",
+    "name": "Dr. Bipin Sinha",
+    "qualification": "MBBS, MD (General Medicine), DM (Cardiology), AACC",
+    "days": "MON - SAT",
+    "time": "12:00PM-2:00PM",
+    "fee": "\u20b9790"
+  },
+  {
+    "department": "Cardiology",
+    "name": "Dr. Uday Shankar",
+    "qualification": "MBBS, MD, D.Cardio, FCCS",
+    "days": "MON-SAT",
+    "time": "12:00PM-2:00PM",
+    "fee": "\u20b9790"
+  },
+  {
+    "department": "Urology",
+    "name": "Dr Saket Narnoli",
+    "qualification": "Urologist, Andrologist , Uro-onco & Laparoscopy Surgeon, MBBS, MS, M.Ch (Urology)",
+    "days": "MON, TUE, WED",
+    "time": "12:00AM-2:00PM",
+    "fee": "\u20b9770"
+  },
+  {
+    "department": "Urology",
+    "name": "Dr. Vishwaroop Guha",
+    "qualification": "MBBS, MS, M.Ch. (Urology)",
+    "days": "WED, THU, FRI",
+    "time": "12:00PM-2:00PM",
+    "fee": "\u20b9570"
+  },
+  {
+    "department": "Neurosurgery",
+    "name": "Dr Rajesh Kumar Singh",
+    "qualification": "MBBS, MS, M.Ch",
+    "days": "MON - SAT",
+    "time": "10:30AM-2:00PM",
+    "fee": "\u20b9470"
+  },
+  {
+    "department": "Neurosurgery",
+    "name": "Dr. Chetan Anand",
+    "qualification": "MBBS, MS, M. Ch",
+    "days": "MON-SAT",
+    "time": "10:00AM-2:00PM",
+    "fee": "\u20b9470"
+  },
+  {
+    "department": "Orthopaedics",
+    "name": "Dr. Mukesh Kumar",
+    "qualification": "MBBS, MS (Orthopedics)",
+    "days": "MON-SAT",
+    "time": "10:00AM-2:00PM",
+    "fee": "\u20b9420"
+  }
+]

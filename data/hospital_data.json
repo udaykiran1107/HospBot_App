@@ -1,0 +1,87 @@
+{
+    "departments": [
+        {
+            "department_name": "Orthopedics",
+            "description": "This department offers specialised care in the field of complex, trauma, poly trauma and related sub \u2013 specialists. Our specialists provide best clinical management related to bone, joints,and musculoskeletal disorders. Some of our other services are TKR, THR, arthritis, custom implant surgeries and spot related injuries.",
+            "services": [
+                "Total Knee Replacement.",
+                "Total Hip Replacement."
+            ],
+            "doctors": [
+                {
+                    "name": "Dr. Mukesh Kumar",
+                    "qualification": "MBBS, MS (Orthopedics)",
+                    "specialty": "Orthopaedics"
+                }
+            ]
+        },
+        {
+            "department_name": "Cardiology",
+            "description": "Petabytz Hospitals Department of Cardiology offers 24/7 comprehensive tertiary care for all cardiac complaints. It is supported by state of the art facilities and a highly skilled team of professionals. Critical care services are the best with a fully equipped 22 bedded coronary care unit having the latest equipment in monitoring well trained staff. Facilities: (Non Invasive Cathlab) Cath Lab: It has state of the art digital catheterisation lab with Philips FD 10 with stent boost advance Cathlab. Coronary Angioplasty stenting: We are pioneers of primary angioplasty in acute myocardial infarction in our State. Emergency /Primary angioplasty & temporary pacemaker done (24X7)X365 days. Heart Failure Clinic: Our Specialist will assist you the guideline based treatment for the known case of heart failure and its management. Symptoms of Heart Failure: Our clinic will help you to receive more convenient follow up care and immediate emergency case. Device Clinic: We provide complete care for people with heart rhythm disorders. Our Specialists has extensive experience in managing the pacemaker, implantable cardio inverter defibrillator or biventricular device. We perform a complete evaluation of device function and diagnostic sign to ensure the device is optimally programmed to provide the patient the best quality of life and maximise the device functionality. We have dedicated critical care beds for post-operative care and our specialists has a wide years of experience to perform cardiac catheterization and its associated procedures such as The department also offers cutting edge Tests like echo cardiography, TMT, ECG, Colour Doppler and Trans oesophageal Echocardiogram.",
+            "services": [
+                "ECG.",
+                "Echocardiography.",
+                "Contrast Echocardiography.",
+                "Stress Echocardiography.",
+                "TEE (Tranesohagol Echocardiogram).",
+                "Hotler.",
+                "TMT.",
+                "Paediatric and Neonatal Echocardiography"
+            ],
+            "doctors": [
+                {
+                    "name": "Dr. Suraj H. Chavan",
+                    "qualification": "MBBS, MD, DNB (Cardiology)",
+                    "specialty": "Cardiology"
+                },
+                {
+                    "name": "Dr. Uday Shankar",
+                    "qualification": "MBBS, MD, D.Cardio, FCCS",
+                    "specialty": "Cardiology"
+                },
+                {
+                    "name": "Dr. Bipin Sinha",
+                    "qualification": "MBBS, MD (General Medicine), DM (Cardiology), AACC",
+                    "specialty": "Cardiology"
+                }
+            ]
+        },
+        {
+            "department_name": "Neurosciences",
+            "description": "Petabytz Hospitals Department of Neurosciences is an integrated department which provides medical services to all types of Neurological disorders. Our expert care is complimented by the state of the art infrastructure from lifesaving intervention for acute brain trauma to skilful medication of chronic illness through medicine or surgery. The department has 2 divisions. Neurology and Neurosurgery which works in sync to provide best diagnosticand treatment facilities for brain and nervous system disorders.",
+            "services": [
+               
+            ],
+            "doctors": [
+                {
+                    "name": "Dr Rajesh Kumar Singh",
+                    "qualification": "MBBS, MS, M.Ch",
+                    "specialty": "Neurosurgery"
+                },
+                {
+                    "name": "Dr. Chetan Anand",
+                    "qualification": "MBBS, MS, M. Ch",
+                    "specialty": "Neurosurgery"
+                }
+            ]
+        },
+        {
+            "department_name": "Urology",
+            "description": "Petabytz Hospitals department of Urology offers a wide range for urological diseases. The hospital is well equipped with modern facilities and latest equipment to treat all urological disorders such as Uro-Oncology, reconstructive urology and paediatric urologyservices. The department offers round the clock emergency services for urinary obstruction, trauma and other emergencies.",
+            "services": [
+            ],
+            "doctors": [
+                {
+                    "name": "Dr. Vishwaroop Guha",
+                    "qualification": "MBBS, MS, M.Ch. (Urology)",
+                    "specialty": "Urology"
+                },
+                {
+                    "name": "Dr Saket Narnoli",
+                    "qualification": "Urologist, Andrologist , Uro-onco & Laparoscopy Surgeon, MBBS, MS, M.Ch (Urology)",
+                    "specialty": "Urology"
+                }
+            ]
+        }
+    ]
+}
